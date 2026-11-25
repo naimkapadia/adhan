@@ -5,6 +5,11 @@
     "adhan": "https://YOUR-SERVER/Adhan/Makkah.mp3",
     "fajr": "https://YOUR-SERVER/Adhan/MakkahFajr.mp3"
   },
+ {
+    "name": "naimtest",
+    "adhan": "http://82.14.254.238:8000/qurannextgen/QariAbdulAzizSahim.mp3",
+    "fajr": "http://82.14.254.238:8000/qurannextgen/QariAbdulAzizSahim.mp3"
+  },
   {
     "name": "Madinah",
     "adhan": "https://YOUR-SERVER/Adhan/Madinah.mp3",
