@@ -2,7 +2,7 @@
 [
   {
     "name": "Makkah",
-    "adhan": "https://YOUR-SERVER/Adhan/Makkah.mp3",
+    "adhan": "http://82.14.254.238:8000/Makkah.mp3",
     "fajr": "https://YOUR-SERVER/Adhan/MakkahFajr.mp3"
   },
  {
