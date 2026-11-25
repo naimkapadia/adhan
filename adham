@@ -1,0 +1,13 @@
+
+[
+  {
+    "name": "Makkah",
+    "adhan": "https://YOUR-SERVER/Adhan/Makkah.mp3",
+    "fajr": "https://YOUR-SERVER/Adhan/MakkahFajr.mp3"
+  },
+  {
+    "name": "Madinah",
+    "adhan": "https://YOUR-SERVER/Adhan/Madinah.mp3",
+    "fajr": "https://YOUR-SERVER/Adhan/MadinahFajr.mp3"
+  }
+]
