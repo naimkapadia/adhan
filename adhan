@@ -3,16 +3,32 @@
   {
     "name": "Makkah",
     "adhan": "http://82.14.254.238:8000/Adhan/Makkahadhan.mp3",
-    "fajr": "https://YOUR-SERVER/Adhan/MakkahFajr.mp3"
+    "fajr": "http://82.14.254.238:8000/Adhan/Makkahfajradhan.mp3"
   },
  {
-    "name": "naimtest",
-    "adhan": "http://82.14.254.238:8000/qurannextgen/QariAbdulAzizSahim.mp3",
-    "fajr": "http://82.14.254.238:8000/qurannextgen/QariAbdulAzizSahim.mp3"
+    "name": "Alquds",
+    "adhan": "http://82.14.254.238:8000/Adhan/Alqudsazaan.mp3",
+    "fajr": "http://82.14.254.238:8000/Adhan/Alqudsfajradhan.mp3"
   },
+ {
+    "name": "Kuwait",
+    "adhan": "http://82.14.254.238:8000/Adhan/Kuwaitadhan.mp3",
+    "fajr": "http://82.14.254.238:8000/Adhan/Kuwaitfajradhan.mp3"
+  },
+ {
+    "name": "Pakistan",
+    "adhan": "http://82.14.254.238:8000/Adhan/Pakistanadhan.mp3",
+    "fajr": "http://82.14.254.238:8000/Adhan/Pakistanfajradhan.mp3"
+  },
+ {
+    "name": "Turkey",
+    "adhan": "http://82.14.254.238:8000/Adhan/Turkeyadhan.mp3",
+    "fajr": "http://82.14.254.238:8000/Adhan/Turkeyfajradhan.mp3"
+  },
+
   {
-    "name": "Madinah",
-    "adhan": "https://YOUR-SERVER/Adhan/Madinah.mp3",
-    "fajr": "https://YOUR-SERVER/Adhan/MadinahFajr.mp3"
+    "name": "Egypt",
+    "adhan": "http://82.14.254.238:8000/Adhan/Egyptadhaan.mp3",
+    "fajr": "http://82.14.254.238:8000/Adhan/Egyptfajradhan.mp3"
   }
 ]
